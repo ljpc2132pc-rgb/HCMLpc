@@ -1,0 +1,241 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>竹苗區攝影聯盟</title><meta name="claude:search" content="新竹與苗栗各校攝影社團聯盟的網站。首頁是會自動對焦的全螢幕照片輪播，下方有常用服務、最新消息、活動日程（可加入 Google 日曆）、會員社團、器材借用、影像紀事，以及提案與合作表單。畫面以相機取景器與底片顯影為意象，類似學生自治組織的資訊整合網站。"><meta name="description" content="竹苗區攝影聯盟串連新竹與苗栗各校攝影社團，提供活動日程、器材借用、影像紀事與合作提案入口。"><meta name="theme-color" content="#12233b"><meta property="og:title" content="竹苗區攝影聯盟"><meta property="og:description" content="串連新竹與苗栗各校攝影社團，讓器材流動，讓影像相遇。"><meta property="og:locale" content="zh_TW"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;900&amp;display=swap"><style id="css">
+:root{--bg:#eef1f5;--fg:#12233b;--mut:#56647a;--cd:#fff;--ln:#12233b2b;--ac:#ffb400;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b2e;--fg:#e9eef6;--mut:#93a2b8;--cd:#17283f;--ln:#ffffff24}}
+:root[data-theme="dark"]{--bg:#0f1b2e;--fg:#e9eef6;--mut:#93a2b8;--cd:#17283f;--ln:#ffffff24}
+*,::before,::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:hidden}
+body:not(.go){overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:#0b1626d9;backdrop-filter:blur(14px)}
+a{color:inherit}h1,h2,h3,p{margin:0}
+#ld{position:fixed;inset:0;z-index:99;color:#e9eef6;display:grid;place-items:center}
+#ld::before,#ld::after{content:"";position:absolute;left:0;right:0;height:50.5%;background:#0b1626;transition:transform 1.1s cubic-bezier(.77,0,.18,1)}
+#ld::before{top:0}#ld::after{bottom:0}
+#ld.out{pointer-events:none}#ld.out::before{transform:translateY(-100%)}#ld.out::after{transform:translateY(100%)}
+#ld div{position:relative;z-index:1;text-align:center;transition:opacity .4s}#ld.out div{opacity:0}
+#ld b{display:block;font-size:clamp(64px,22vw,160px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+#ld small{display:block;opacity:.7;margin-top:8px}
+#ld i{display:block;height:2px;width:min(240px,60vw);margin:16px auto 0;background:var(--ac);transform:scaleX(0);transform-origin:left}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 10px) 5vw 10px;background:#0b1626d9;backdrop-filter:blur(14px);color:#e9eef6}
+.lg{text-decoration:none;font-weight:900;letter-spacing:.04em}
+#mn{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+#mn a{text-decoration:none;font-size:14px;opacity:.85}#mn a:hover{opacity:1}
+#mn .cta{background:var(--ac);color:#12233b;padding:6px 16px;border-radius:99px;opacity:1;font-weight:500}
+#bg{display:none;background:none;border:0;padding:10px;cursor:pointer}
+#bg i{display:block;width:22px;height:2px;background:#e9eef6;transition:transform .4s}#bg i+i{margin-top:6px}
+#bg.x i:first-child{transform:translateY(4px) rotate(45deg)}#bg.x i+i{transform:translateY(-4px) rotate(-45deg)}
+@media(max-width:820px){#bg{display:block}#mn{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:#0b1626;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .6s cubic-bezier(.7,0,.2,1),visibility .6s}#mn.open{clip-path:inset(0);visibility:visible}#mn a{display:block;padding:15px 5vw;font-size:18px}#mn .cta{border-radius:0;background:none;color:var(--ac)}}
+.hero{position:relative;min-height:calc(100svh - env(safe-area-inset-top,0px));display:flex;align-items:flex-end;color:#fff;background:#0b1626;overflow:hidden}
+.sl{position:absolute;inset:0;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 9s linear}
+.sl.on{opacity:1;transform:scale(1.2)}
+.hero::after{pointer-events:none;content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b162680,transparent 30%,#0b1626e6)}
+.vf{position:absolute;z-index:2;pointer-events:none;inset:calc(env(safe-area-inset-top,0px) + 74px) 4vw 4vw;opacity:.8;background:linear-gradient(#fff,#fff) left top/26px 2px,linear-gradient(#fff,#fff) left top/2px 26px,linear-gradient(#fff,#fff) right top/26px 2px,linear-gradient(#fff,#fff) right top/2px 26px,linear-gradient(#fff,#fff) left bottom/26px 2px,linear-gradient(#fff,#fff) left bottom/2px 26px,linear-gradient(#fff,#fff) right bottom/26px 2px,linear-gradient(#fff,#fff) right bottom/2px 26px;background-repeat:no-repeat}
+.fx{position:absolute;z-index:2;width:68px;height:68px;margin:-34px 0 0 -34px;border:2px solid var(--ac);pointer-events:none;transition:left 1s cubic-bezier(.6,0,.2,1),top 1s cubic-bezier(.6,0,.2,1)}
+.fx.hunt{animation:hunt .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes hunt{0%{transform:scale(2.4);opacity:0}40%{opacity:1}100%{transform:none}}
+.hc{pointer-events:none;position:relative;z-index:3;padding:0 calc(4vw + 22px) calc(4vw + 70px);width:100%}
+.hero h1{font-size:clamp(52px,15vw,148px);font-weight:900;line-height:1.04;letter-spacing:-.02em}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+body.go .ln>span{transform:none}
+.hero p{max-width:30em;margin-top:14px;opacity:0;transition:opacity 1s .9s}body.go .hero p{opacity:.92}
+.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.b{display:inline-block;border:1px solid #ffffff99;color:#fff;text-decoration:none;padding:9px 22px;border-radius:99px;font-weight:500;transition:background .3s,color .3s}
+.b:hover{background:#fff;color:#12233b}.b.p{background:var(--ac);border-color:var(--ac);color:#12233b}
+.hud{position:absolute;z-index:3;left:calc(4vw + 22px);right:calc(4vw + 22px);bottom:calc(4vw + 18px);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-variant-numeric:tabular-nums}
+.hud>div{display:flex;align-items:center;gap:12px}
+#dots{display:flex;gap:8px}
+#dots button{width:22px;height:4px;border:0;padding:0;background:#ffffff66;cursor:pointer;transition:background .4s,width .4s}
+#dots button.on{background:var(--ac);width:38px}
+#pz{font:inherit;font-size:13px;color:#fff;background:none;border:1px solid #ffffff80;border-radius:99px;padding:2px 12px;cursor:pointer}
+.sec{max-width:1160px;margin:auto;padding:96px 6vw 24px}
+h2{font-size:clamp(30px,6vw,54px);font-weight:900;line-height:1.3;letter-spacing:-.01em;margin-bottom:28px}
+.mk{overflow:hidden;padding-bottom:.08em}.mk>span{display:block;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}.mk.in>span{transform:none}
+.lead{color:var(--mut);max-width:34em}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--fg);border-bottom:1px solid var(--ln)}
+.svc a{text-decoration:none;padding:22px 20px 22px 0;margin-left:20px;border-left:1px solid var(--ln);padding-left:20px;transition:background .3s}
+.svc a:first-child{border-left:0;margin-left:0;padding-left:0}
+.svc a:hover b{text-decoration:underline;text-decoration-color:var(--ac);text-underline-offset:6px;text-decoration-thickness:3px}
+.svc b{display:block;font-size:22px;font-weight:900}.svc span{color:var(--mut);font-size:14px}
+@media(max-width:820px){.svc{grid-template-columns:1fr 1fr}.svc a{margin:0;padding:18px 12px;border-left:0;border-bottom:1px solid var(--ln)}.svc a:nth-child(odd){padding-left:0}.svc a:nth-child(even){border-left:1px solid var(--ln);padding-left:16px}.svc a:nth-last-child(-n+2){border-bottom:0}}
+.nw{display:grid;gap:0}
+.nw a,.nw div.n{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--ln);text-decoration:none}
+.nw small{color:var(--mut);font-variant-numeric:tabular-nums}.nw b{font-weight:500}
+.nw .em{color:var(--mut);padding:18px 0;border-top:1px solid var(--ln)}
+.two{display:grid;grid-template-columns:1fr 1.15fr;gap:56px}
+@media(max-width:820px){.two{grid-template-columns:1fr;gap:32px}}
+.org{border-left:2px solid var(--ln);padding-left:24px}
+.nd{position:relative;padding:12px 0}
+.nd::before{content:"";position:absolute;left:-31px;top:21px;width:12px;height:12px;border-radius:50%;background:var(--ac);border:2px solid var(--bg)}
+.nd b{display:block;font-weight:900;font-size:18px}.nd span{color:var(--mut);font-size:14px}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;border-top:1px solid var(--ln);padding-top:10px}
+.kids div{padding:8px 0}.kids b{display:block}.kids span{color:var(--mut);font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{font:inherit;font-size:14px;padding:5px 16px;border-radius:99px;border:1px solid var(--ln);background:none;color:var(--fg);cursor:pointer;transition:background .3s,color .3s}
+.chips button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.st>*{animation:stg .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*60ms)}
+@keyframes stg{from{opacity:0;transform:translateY(14px)}}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 20px}
+.th{aspect-ratio:4/3;overflow:hidden;border-radius:4px;margin-bottom:10px}
+.th div{height:100%;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.mg>*:hover .th div{transform:scale(1.1)}
+.mg h3{font-size:18px;font-weight:900}.mg p{color:var(--mut);font-size:14px}
+.row{display:grid;grid-template-columns:76px 1fr auto;gap:18px;align-items:center;padding:20px 0;border-top:1px solid var(--ln)}
+.row:last-child{border-bottom:1px solid var(--ln)}.row.pa{opacity:.55}
+.dt{text-align:center;line-height:1.1}.dt b{display:block;font-size:38px;font-weight:900}.dt small{color:var(--mut)}
+.row h3{font-size:19px;font-weight:900}.row p{color:var(--mut);font-size:14px}
+.gc{font-size:14px;text-decoration-color:var(--ac);text-underline-offset:5px}
+.pill{font-size:13px;padding:3px 14px;border-radius:99px;border:1px solid var(--ln);white-space:nowrap}
+.pill.o{background:var(--ac);border-color:var(--ac);color:#12233b;font-weight:500}
+.gr{grid-template-columns:1fr auto auto}
+@media(max-width:560px){.gr{grid-template-columns:1fr auto}.gr .pill{display:none}}
+.sb{font:inherit;font-size:14px;background:none;border:1px solid var(--fg);color:var(--fg);border-radius:99px;padding:5px 16px;cursor:pointer;transition:background .3s,color .3s}
+.sb:hover{background:var(--fg);color:var(--bg)}
+.panel{background:var(--cd);border:1px solid var(--ln);border-radius:6px;padding:26px}.panel .chips{margin-bottom:18px}
+input,textarea{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--ln);border-radius:4px;padding:11px 14px;margin-bottom:12px}
+input:focus,textarea:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+textarea{min-height:130px;resize:vertical}
+#send{font:inherit;font-weight:500;background:var(--ac);color:#12233b;border:0;border-radius:99px;padding:11px 28px;cursor:pointer}
+#hint{display:block;margin-top:10px;color:var(--mut);font-size:14px}
+.film{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:8px}
+.tl{position:relative;border-radius:4px;overflow:hidden;filter:grayscale(1) blur(10px) contrast(1.4);transform:scale(1.05);transition:filter 1.5s ease,transform 1.5s ease}
+.tl.in{filter:none;transform:none}.tl.t{grid-row:span 2}.tl.w{grid-column:span 2}
+.tl div{position:absolute;inset:0;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.tl:hover div{transform:scale(1.08)}
+.tl span{position:absolute;left:10px;bottom:8px;right:10px;color:#fff;font-size:13px;text-shadow:0 1px 6px #000a}
+footer{margin-top:96px;padding:36px 6vw;border-top:1px solid var(--ln);color:var(--mut);font-size:14px}
+footer .fl{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+footer details{max-width:34em;margin:auto}footer summary{cursor:pointer;display:inline-block}
+footer .cp{text-align:center;margin-top:18px}footer p{margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition-duration:.01ms!important}.mk>span,.ln>span,.tl{transform:none;filter:none}html{scroll-behavior:auto}}
+.pg{display:none}.pg.on{display:block}.hero.pg.on{display:flex}
+#sls{position:absolute;inset:0}.hc a{pointer-events:auto}
+.hud a{color:#fff;text-decoration:underline;text-decoration-color:var(--ac);text-underline-offset:5px}
+.cl{display:block;color:inherit;text-decoration:none}a.cl:hover h3{text-decoration:underline;text-decoration-color:var(--ac);text-underline-offset:5px}a.tl{display:block;text-decoration:none}
+.row h3 a{color:inherit;text-decoration-color:var(--ac);text-underline-offset:5px}
+#mn a.on{color:var(--ac);opacity:1}
+#eb0{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:70;font:inherit;font-weight:500;background:var(--ac);color:#12233b;border:0;border-radius:99px;padding:11px 20px;box-shadow:0 6px 24px #0006;cursor:pointer}
+body.ed #eb0{display:none}body.ed{padding-bottom:62vh}
+#ed{position:fixed;left:0;right:0;bottom:0;height:62vh;z-index:80;background:var(--cd);border-top:2px solid var(--ac);display:flex;flex-direction:column;transform:translateY(100%);visibility:hidden;transition:transform .6s cubic-bezier(.7,0,.2,1),visibility .6s}
+#ed.open{transform:none;visibility:visible}
+.eh{padding:12px 4vw 0;display:flex;gap:10px;align-items:flex-start}.eh .chips{margin:0;flex:1;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.eh .chips button{white-space:nowrap}
+#ebd{flex:1;overflow:auto;padding:4px 4vw}
+.rc{border:1px solid var(--ln);border-radius:6px;padding:14px;margin:10px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 14px;align-items:start}
+.rc label,.rc>div>span{display:block;font-size:13px;color:var(--mut)}
+.rc input,.rc textarea,.rc select{margin:2px 0 8px;font-size:15px}.rc textarea{min-height:90px}
+select{width:100%;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--ln);border-radius:4px;padding:11px 14px}
+.im{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.im input{width:auto;max-width:190px;margin:0;font-size:13px}.thm{width:52px;height:40px;border-radius:4px;flex:none}
+.add{margin:6px 0 14px}
+.ef{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4vw calc(env(safe-area-inset-bottom,0px) + 10px);border-top:1px solid var(--ln);font-size:13px;color:var(--mut)}
+#sv{font:inherit;font-weight:500;background:var(--ac);color:#12233b;border:0;border-radius:99px;padding:10px 22px;cursor:pointer;white-space:nowrap}
+#mn{margin-left:auto}#th{font:inherit;font-size:13px;color:#e9eef6;background:none;border:1px solid #ffffff59;border-radius:99px;padding:3px 14px;margin-left:18px;cursor:pointer;white-space:nowrap;transition:background .3s,color .3s}#th:hover{background:#e9eef6;color:#12233b}#th:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media(max-width:820px){#th{order:1;margin-left:auto}#bg{order:2}}
+body,.panel,input,textarea,select{transition:background-color .4s,color .4s,border-color .4s}
+#sh{position:fixed;inset:0;z-index:90;pointer-events:none;visibility:hidden;transition:visibility 0s .6s}
+#sh.on{visibility:visible;transition:none}
+#sh::before,#sh::after{content:"";position:absolute;left:0;right:0;height:50.5%;background:#0b1626;transition:transform .5s cubic-bezier(.7,0,.3,1)}
+#sh::before{top:0;transform:translateY(-100%);border-bottom:2px solid var(--ac)}#sh::after{bottom:0;transform:translateY(100%)}
+#sh.on::before,#sh.on::after{transform:none;transition-duration:.36s}
+.pg.on.fi{animation:fi .7s cubic-bezier(.2,.8,.2,1) backwards}.hero.pg.on.fi{animation-name:fo}
+@keyframes fi{from{opacity:0;transform:translateY(18px)}}@keyframes fo{from{opacity:0}}
+</style></head><body id="top"><div id="ld"><div><b id="ldn">0</b><small>竹苗區攝影聯盟 對焦中</small><i id="ldb"></i></div></div><header><a class="lg" href="#home" data-k="name">竹苗區攝影聯盟</a><button id="bg" aria-label="開啟選單" aria-expanded="false" aria-controls="mn"><i></i><i></i></button><ul id="mn"><li><a href="#news">最新消息</a></li><li><a href="#events">活動日程</a></li><li><a href="#about">關於聯盟</a></li><li><a href="#members">會員社團</a></li><li><a href="#gear">器材交流</a></li><li><a href="#gallery">影像紀事</a></li><li><a class="cta" href="#contact">提案與合作</a></li></ul><button id="th" aria-label="切換深色或淺色模式" aria-pressed="false"></button></header><main>
+<section class="hero" id="hero" aria-label="首頁輪播"><div id="sls"></div><div class="vf"></div><div class="fx" id="fx"></div>
+<div class="hc"><h1><span class="ln"><span data-k="t1">竹苗區</span></span><span class="ln"><span data-k="t2">攝影聯盟</span></span></h1><p data-k="sub">串連新竹與苗栗各校攝影社團，讓器材流動，讓影像相遇。</p><div class="btns"><a class="b p" href="#contact">提出活動提案</a><a class="b" href="#events">查看活動日程</a></div></div>
+<div class="hud"><div><span id="pl" aria-live="polite"></span></div><div><div id="dots"></div><button id="pz" aria-pressed="false">暫停</button></div><span id="ex"></span></div></section>
+<section class="sec" id="svc"><h2 class="mk"><span>常用服務</span></h2><nav class="svc" aria-label="常用服務"><a href="#gear"><b>器材借用</b><span>查看各校可借的機身與鏡頭</span></a><a href="#contact" data-tab="0"><b>活動提案</b><span>提出聯合外拍或展覽構想</span></a><a href="#contact" data-tab="1"><b>加入聯盟</b><span>學校社團申請成為會員</span></a><a href="#contact" data-tab="1"><b>聯絡窗口</b><span>合作邀請與一般洽詢</span></a></nav></section>
+<section class="sec" id="news"><h2 class="mk"><span>最新消息</span></h2><div class="nw" id="nw"></div></section>
+<section class="sec" id="events"><h2 class="mk"><span>活動日程</span></h2><p class="lead" style="margin-bottom:22px">即將到來的活動排在前面，已結束的放在最後。每個活動都能一鍵加入 Google 日曆。</p><div id="ev"></div></section>
+<section class="sec" id="about"><div class="two"><div><h2 class="mk"><span data-k="abT">一起拍，也一起借</span></h2><p class="lead" data-k="ab1">竹苗區攝影聯盟由新竹與苗栗的學校攝影社團組成。我們輪流主辦聯合外拍與展覽，彼此支援器材與教學，讓小社團也能辦大活動。</p><p class="lead" data-k="ab2" style="margin-top:14px">目前有 12 個會員社團，每年舉辦約 24 場活動，共享器材超過 86 件。</p></div><div><div class="org" id="org"></div><div class="kids" id="kids" style="margin-top:18px"></div></div></div></section>
+<section class="sec" id="members"><h2 class="mk"><span>會員社團</span></h2><div class="chips" id="mc" role="group" aria-label="依縣市篩選"></div><div class="mg st" id="mg"></div></section>
+<section class="sec" id="gear"><h2 class="mk"><span>器材交流</span></h2><div class="chips" id="gc" role="group" aria-label="依類別篩選"></div><div id="gr" class="st"></div></section>
+<section class="sec" id="gallery"><h2 class="mk"><span>影像紀事</span></h2><div class="film" id="fm"></div></section>
+<section class="sec" id="contact"><h2 class="mk"><span>提案與合作</span></h2><div class="panel"><div class="chips" id="tb" role="group" aria-label="表單類型"></div><label for="fn" class="lead">你的名字與學校社團</label><input id="fn" autocomplete="name"><label for="fe" class="lead">聯絡信箱</label><input id="fe" type="email" autocomplete="email"><label for="fm2" class="lead" id="fl">想提出的活動</label><textarea id="fm2"></textarea><button id="send">用信箱寄出</button><span id="hint">按下後會開啟你的郵件程式。收件信箱是 <b data-k="mail">contact@example.org</b>。</span></div></section>
+</main><footer><div class="fl"><a href="#home">首頁</a><a href="#events">活動日程</a><a href="#contact">聯絡我們</a></div><div class="cp"><details><summary>隱私政策</summary><p>本站不蒐集個人資料，也沒有後端。表單內容只會在你按下送出後，交給你自己的郵件程式處理。</p></details><details style="margin-top:8px"><summary>無障礙聲明</summary><p>本站支援鍵盤操作、淺色與深色模式，並遵守系統的「減少動態效果」設定。首頁輪播可隨時暫停。若遇到閱讀或操作困難，請來信告訴我們。</p></details><p style="margin-top:18px" data-k="foot">竹苗區攝影聯盟，本站圖片為示意，歡迎提供授權照片替換。</p></div></footer><button id="eb0" hidden="">✎ 編輯網站</button><div id="ed" role="dialog" aria-label="網站編輯器"><datalist id="pl2"><option value="#home"></option><option value="#news"></option><option value="#events"></option><option value="#about"></option><option value="#members"></option><option value="#gear"></option><option value="#gallery"></option><option value="#contact"></option></datalist><div class="eh"><div class="chips" id="et"></div><button class="sb" id="ex2">關閉</button></div><div id="ebd"></div><div class="ef"><span id="es">改完按「發佈」才會對所有人生效</span><button id="sv">發佈</button></div></div><script type="application/json" id="site-data">{"site":{"name":"竹苗區攝影聯盟","t1":"竹苗區","t2":"攝影聯盟","sub":"串連新竹與苗栗各校攝影社團，讓器材流動，讓影像相遇。","abT":"一起拍，也一起借","ab1":"竹苗區攝影聯盟由新竹與苗栗的學校攝影社團組成。我們輪流主辦聯合外拍與展覽，彼此支援器材與教學，讓小社團也能辦大活動。","ab2":"目前有 12 個會員社團，每年舉辦約 24 場活動，共享器材超過 86 件。","mail":"contact@example.org","foot":"竹苗區攝影聯盟，本站圖片為示意，歡迎提供授權照片替換。"},"slides":[{"p":"新竹 17 公里海岸線","f":"f/8","s":"1/500","i":100,"x":68,"y":46,"img":"","link":"#events"},{"p":"苗栗 火炎山","f":"f/5.6","s":"1/250","i":200,"x":30,"y":40,"img":"","link":"#gallery"},{"p":"竹北 客家文化園區","f":"f/2.8","s":"1/60","i":800,"x":55,"y":55,"img":"","link":"#members"},{"p":"頭份 小鎮街角","f":"f/4","s":"1/125","i":400,"x":40,"y":48,"img":"","link":"#gear"}],"news":[{"d":"2026-12-05","t":"人像打光工作坊開放報名，名額 30 人","l":"#events"},{"d":"2026-11-28","t":"年度成果影展圓滿落幕，影像已上傳至影像紀事","l":"#gallery"}],"org":[{"n":"聯盟大會","d":"各校社長與指導老師，共同決定年度方向"},{"n":"會長與副會長","d":"由會員社團輪值，代表聯盟對外聯繫"}],"kids":[{"n":"活動組","d":"聯合外拍、展覽、工作坊"},{"n":"器材組","d":"管理器材清單與借用"},{"n":"教學組","d":"安排講師與攝影課程"},{"n":"公關組","d":"社群經營與對外合作"}],"members":[{"name":"拾光攝影社","school":"○○高中","region":"新竹市","count":32,"img":"","link":""},{"name":"定焦社","school":"○○高中","region":"新竹縣","count":18,"img":"","link":""},{"name":"取景社","school":"○○高中","region":"新竹縣","count":25,"img":"","link":""},{"name":"光圈社","school":"○○高中","region":"苗栗縣","count":21,"img":"","link":""},{"name":"暗房社","school":"○○高中","region":"苗栗縣","count":14,"img":"","link":""},{"name":"長曝社","school":"○○高中","region":"新竹市","count":27,"img":"","link":""}],"events":[{"date":"2026-12-13","title":"人像打光工作坊","place":"竹北，場地待定","st":"報名中","link":""},{"date":"2026-12-20","title":"竹苗聯合外拍日","place":"新竹 17 公里海岸線","st":"報名中","link":""},{"date":"2027-01-09","title":"校際攝影交流展","place":"苗栗文化場館","st":"籌備中","link":""},{"date":"2026-11-22","title":"年度成果影展","place":"新竹市","st":"籌備中","link":""}],"gear":[{"name":"全幅無反機身，2 台","school":"拾光攝影社","cat":"機身","st":"可借"},{"name":"24–70mm f/2.8 鏡頭","school":"取景社","cat":"鏡頭","st":"可借"},{"name":"AD200 外拍閃燈組","school":"光圈社","cat":"燈光","st":"借出中"},{"name":"碳纖維三腳架，4 支","school":"定焦社","cat":"腳架","st":"可借"},{"name":"85mm f/1.8 人像鏡","school":"暗房社","cat":"鏡頭","st":"借出中"},{"name":"LED 持續燈，2 盞","school":"拾光攝影社","cat":"燈光","st":"徵求"}],"gal":[{"title":"海岸日出","size":"","img":"","link":"#events"},{"title":"火炎山稜線","size":"t","img":"","link":""},{"title":"打光練習","size":"w","img":"","link":"#events"},{"title":"校際展現場","size":"","img":"","link":""},{"title":"街角光影","size":"","img":"","link":""},{"title":"夜間長曝","size":"w","img":"","link":""},{"title":"社課實拍","size":"","img":"","link":"#members"},{"title":"成果影展","size":"t","img":"","link":""}]}</script><script id="app-js">
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const HEAD0=[...document.head.querySelectorAll('meta[charset],meta[name="viewport"],meta[name="claude:search"],meta[name="description"],meta[name="theme-color"],meta[property^="og:"],title,link[href^="https://fonts.googleapis.com"],style#css')].map(e=>e.outerHTML).join(""),BODY0=["#ld","header","main","footer","#eb0","#ed"].map(s=>$(s).outerHTML).join("");
+let D=JSON.parse($("#site-data").textContent);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uniq=a=>[...new Set(a)];
+const PAGES=["home","news","events","about","members","gear","gallery","contact"];
+const PG={hero:"home",svc:"home",news:"home news",events:"events",about:"about",members:"members",gear:"gear",gallery:"gallery",contact:"contact"};
+const ok=l=>typeof l=="string"&&(/^https:\/\//.test(l)||(l[0]=="#"&&PAGES.includes(l.slice(1))));
+const hr=l=>'href="'+esc(l)+'"'+(l[0]=="#"?"":' target="_blank" rel="noopener"');
+const W=(l,c,s,h)=>ok(l)?'<a class="cl '+c+'" '+hr(l)+' style="'+s+'">'+h+"</a>":'<div class="'+c+'" style="'+s+'">'+h+"</div>";
+const L=(l,h)=>ok(l)?"<a "+hr(l)+">"+h+"</a>":h;
+const ph=i=>{const h=(i*47+200)%360;return"background:radial-gradient(circle at "+(25+(i*17)%50)+"% 48%,#fff3c4 0 4%,#ffb40066 5%,transparent 16%),linear-gradient(180deg,hsl("+h+",55%,30%),hsl("+(h+35)%360+",75%,62%) 58%,hsl("+(h+190)%360+",35%,16%) 58%)"};
+const bgi=(o,i)=>/^[0-9a-f]{32}$/.test(o.img||"")?"background:url(/_blob/"+o.img+") center/cover":ph(i);
+const p2=n=>String(n).padStart(2,"0"),t0=new Date(),today=t0.getFullYear()+"-"+p2(t0.getMonth()+1)+"-"+p2(t0.getDate());
+let cur=0,paused=false,mr="",gc="";
+function chips(el,list,sel,cb){el.innerHTML=["全部",...list].map((x,i)=>{const on=i?x==sel:!sel;return'<button aria-pressed="'+on+'"'+(on?' class="on"':"")+">"+esc(x)+"</button>"}).join("");el.onclick=e=>{const b=e.target.closest("button");if(b)cb(b.textContent=="全部"?"":b.textContent)}}
+const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.2}):null;
+function obs(){$$(".mk,.tl").forEach(e=>{if(!e.classList.contains("in"))io?io.observe(e):e.classList.add("in")})}
+/* render */
+function rSite(){$$("[data-k]").forEach(e=>e.textContent=D.site[e.dataset.k]||"");document.title=D.site.name}
+function show(n){const N=D.slides.length;if(!N)return;cur=(n+N)%N;const s=D.slides[cur];$$(".sl").forEach((e,i)=>e.classList.toggle("on",i==cur));$$("#dots button").forEach((e,i)=>e.classList.toggle("on",i==cur));$("#pl").innerHTML=L(s.link,esc(s.p));$("#ex").textContent=s.f+"  "+s.s+"  ISO "+s.i;$("#sls").style.cursor=ok(s.link)?"pointer":"";const f=$("#fx");f.style.left=s.x+"%";f.style.top=s.y+"%";f.classList.remove("hunt");void f.offsetWidth;f.classList.add("hunt")}
+function rHero(){$("#sls").innerHTML=D.slides.map((s,i)=>'<div class="sl" style="'+bgi(s,i)+'" role="img" aria-label="'+esc(s.p)+' 照片"></div>').join("");$("#dots").innerHTML=D.slides.map((s,i)=>'<button aria-label="第 '+(i+1)+' 張"></button>').join("");show(cur)}
+function rNews(){const a=[...D.news].sort((x,y)=>x.d<y.d?1:-1);$("#nw").innerHTML=a.length?a.map(n=>(ok(n.l)?"<a "+hr(n.l)+">":'<div class="n">')+"<small>"+esc(n.d).replace(/-/g,"/")+"</small><b>"+esc(n.t)+"</b>"+(ok(n.l)?"</a>":"</div>")).join(""):'<div class="em">目前沒有新公告。有新消息時會顯示在這裡。</div>'}
+const gcl=e=>{const a=e.date.replace(/-/g,""),n=new Date(e.date+"T00:00:00");n.setDate(n.getDate()+1);return"https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("竹苗區攝影聯盟｜"+e.title)+"&dates="+a+"/"+n.getFullYear()+p2(n.getMonth()+1)+p2(n.getDate())+"&ctz=Asia%2FTaipei&location="+encodeURIComponent(e.place)};
+function rEv(){const v=D.events.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.date)),up=v.filter(e=>e.date>=today).sort((a,b)=>a.date<b.date?-1:1),pa=v.filter(e=>e.date<today).sort((a,b)=>a.date<b.date?1:-1);$("#ev").innerHTML=up.concat(pa).map(e=>{const o=e.date<today,d=e.date.split("-");return'<div class="row'+(o?" pa":"")+'"><div class="dt"><b>'+d[2]+"</b><small>"+(+d[1])+" 月</small></div><div><h3>"+L(e.link,esc(e.title))+"</h3><p>"+esc(e.place)+"</p>"+(o?"":'<a class="gc" target="_blank" rel="noopener" href="'+gcl(e)+'">加入 Google 日曆</a>')+'</div><span class="pill'+(!o&&e.st=="報名中"?" o":"")+'">'+(o?"已結束":esc(e.st))+"</span></div>"}).join("")}
+function rOrg(){$("#org").innerHTML=D.org.map(o=>'<div class="nd"><b>'+esc(o.n)+"</b><span>"+esc(o.d)+"</span></div>").join("");$("#kids").innerHTML=D.kids.map(o=>"<div><b>"+esc(o.n)+"</b><span>"+esc(o.d)+"</span></div>").join("")}
+function rMem(){const rs=uniq(D.members.map(m=>m.region));if(!rs.includes(mr))mr="";chips($("#mc"),rs,mr,v=>{mr=v;rMem()});$("#mg").innerHTML=D.members.map((m,i)=>[m,i]).filter(x=>!mr||x[0].region==mr).map((x,j)=>{const m=x[0];return W(m.link,"","--i:"+j,'<div class="th"><div style="'+bgi(m,x[1])+'"></div></div><h3>'+esc(m.name)+"</h3><p>"+esc(m.school)+"，"+esc(m.region)+"，"+(+m.count||0)+" 人</p>")}).join("")}
+function rGear(){const cs=uniq(D.gear.map(g=>g.cat));if(!cs.includes(gc))gc="";chips($("#gc"),cs,gc,v=>{gc=v;rGear()});$("#gr").innerHTML=D.gear.filter(g=>!gc||g.cat==gc).map((g,i)=>'<div class="row gr" style="--i:'+i+'"><div><h3>'+esc(g.name)+"</h3><p>"+esc(g.school)+'</p></div><span class="pill'+(g.st=="可借"?" o":"")+'">'+esc(g.st)+"</span>"+(g.st=="借出中"?"<span></span>":'<button class="sb" data-g="'+esc(g.name)+'" data-s="'+esc(g.st)+'">'+(g.st=="可借"?"我要借":"我可提供")+"</button>")+"</div>").join("")}
+function rGal(){$("#fm").innerHTML=D.gal.map((g,i)=>W(g.link,"tl "+esc(g.size||""),"",'<div style="'+bgi(g,i)+'"></div><span>'+esc(g.title)+"</span>")).join("");obs()}
+function rAll(){rSite();rHero();rNews();rEv();rOrg();rMem();rGear();rGal()}
+/* 分頁 */
+Object.entries(PG).forEach(([id,p])=>{const e=$("#"+id);e.dataset.pg=p;e.classList.add("pg")});
+document.body.insertAdjacentHTML("beforeend",'<div id="sh" aria-hidden="true"></div>');let first=true,tid=0;
+let via="fade";document.addEventListener("click",e=>{const a=e.target.closest("a");via=a&&a.closest("header")?"shutter":"fade";setTimeout(()=>{via="fade"},600)},true);
+function route(){const v=via;via="fade";if(first||matchMedia("(prefers-reduced-motion:reduce)").matches){first=false;swap(false);return}if(v=="fade"){swap(true);return}const sh=$("#sh"),id=++tid;sh.classList.add("on");setTimeout(()=>{swap(false);setTimeout(()=>{if(id==tid)sh.classList.remove("on")},140)},400)}
+function swap(f){let n=location.hash.slice(1);if(!PAGES.includes(n))n="home";$$("[data-pg]").forEach(e=>{const on=e.dataset.pg.split(" ").includes(n);e.classList.toggle("on",on);e.classList.remove("fi");if(f&&on){void e.offsetWidth;e.classList.add("fi")}});$$("#mn a").forEach(a=>a.classList.toggle("on",a.hash=="#"+n));scrollTo({top:0,behavior:"instant"})}
+addEventListener("hashchange",route);
+/* hero */
+$("#dots").onclick=e=>{const i=$$("#dots button").indexOf(e.target.closest("button"));if(i>=0)show(i)};
+$("#sls").onclick=()=>{const l=(D.slides[cur]||{}).link;if(ok(l)){if(l[0]=="#")location.hash=l;else open(l,"_blank","noopener")}};
+$("#pz").onclick=()=>{paused=!paused;$("#pz").textContent=paused?"播放":"暫停";$("#pz").setAttribute("aria-pressed",paused)};
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){paused=true;$("#pz").textContent="播放"}
+setInterval(()=>{if(!paused)show(cur+1)},5500);
+/* 表單 */
+const TB=[["活動提案","想提出的活動"],["合作邀請","想合作的內容"],["器材借用","想借用的器材與日期"]];let tab=0;
+function setTab(i){tab=i;$("#tb").innerHTML=TB.map((x,j)=>'<button aria-pressed="'+(j==i)+'" class="'+(j==i?"on":"")+'">'+x[0]+"</button>").join("");$("#fl").textContent=TB[i][1]}
+$("#tb").onclick=e=>{const j=$$("#tb button").indexOf(e.target.closest("button"));if(j>=0)setTab(j)};setTab(0);
+$$("[data-tab]").forEach(a=>a.addEventListener("click",()=>setTab(+a.dataset.tab)));
+$("#send").onclick=()=>{const b="姓名與社團："+$("#fn").value+"\n信箱："+$("#fe").value+"\n\n"+$("#fm2").value;location.href="mailto:"+D.site.mail+"?subject="+encodeURIComponent("["+TB[tab][0]+"] "+$("#fn").value)+"&body="+encodeURIComponent(b)};
+$("#gr").onclick=e=>{const b=e.target.closest("[data-g]");if(!b)return;setTab(2);$("#fm2").value=(b.dataset.s=="可借"?"想借用：":"可提供：")+b.dataset.g+"\n借用日期與用途：";location.hash="#contact"};
+/* 選單 */
+const bg=$("#bg"),mn=$("#mn");bg.onclick=()=>{const o=mn.classList.toggle("open");bg.classList.toggle("x",o);bg.setAttribute("aria-expanded",o)};
+mn.onclick=e=>{if(e.target.closest("a")){mn.classList.remove("open");bg.classList.remove("x");bg.setAttribute("aria-expanded","false")}};
+/* 開場 */
+rAll();route();
+let n=0;const ld=$("#ld"),tk=setInterval(()=>{n=Math.min(100,n+4);$("#ldn").textContent=n;$("#ldb").style.transform="scaleX("+n/100+")";if(n>=100){clearInterval(tk);op()}},35);
+function op(){ld.classList.add("out");document.body.classList.add("go");setTimeout(()=>ld.remove(),1300)}
+setTimeout(()=>{if(document.body.contains(ld)&&!ld.classList.contains("out")){clearInterval(tk);op()}},3500);
+/* 編輯器 */
+const LN=["l","連結","l"],NEW={slides:{p:"新地點",f:"f/4",s:"1/125",i:100,x:50,y:50,img:"",link:""},news:{d:today,t:"新公告",l:""},members:{name:"新社團",school:"○○高中",region:"新竹市",count:10,img:"",link:""},events:{date:today,title:"新活動",place:"地點",st:"報名中",link:""},gear:{name:"新器材",school:"社團",cat:"機身",st:"可借"},gal:{title:"新照片",size:"",img:"",link:""},org:{n:"新職務",d:"說明"},kids:{n:"新組別",d:"說明"}};
+const SC={site:{o:1,t:"網站文字",f:[["name","網站名稱"],["t1","首頁大標第一行"],["t2","首頁大標第二行"],["sub","首頁副標","t"],["abT","關於標題"],["ab1","關於內文一","t"],["ab2","關於內文二","t"],["mail","收件信箱"],["foot","頁尾文字","t"]]},
+slides:{t:"首頁輪播",f:[["img","照片","m"],["link","點照片前往的頁面","l"],["p","地點"],["f","光圈"],["s","快門"],["i","ISO","n"]]},
+news:{t:"最新消息",f:[["d","日期（YYYY-MM-DD）"],["t","標題"],["l","連結","l"]]},
+events:{t:"活動",f:[["date","日期（YYYY-MM-DD）"],["title","活動名稱"],["place","地點"],["st","狀態","s",[["報名中","報名中"],["籌備中","籌備中"]]],["link","活動連結","l"]]},
+members:{t:"會員社團",f:[["img","照片","m"],["link","點照片前往","l"],["name","社團名稱"],["school","學校"],["region","縣市"],["count","人數","n"]]},
+gear:{t:"器材",f:[["name","名稱"],["school","所屬社團"],["cat","類別"],["st","狀態","s",[["可借","可借"],["借出中","借出中"],["徵求","徵求"]]]]},
+gal:{t:"影像紀事",f:[["img","照片","m"],["link","點照片前往","l"],["title","標題"],["size","大小","s",[["","一般"],["t","直式"],["w","橫式"]]]]},
+org:{t:"組織",f:[["n","名稱"],["d","說明"]]},kids:{t:"各組",f:[["n","名稱"],["d","說明"]]}};
+let ek="site";const ed=$("#ed"),ebd=$("#ebd"),es=$("#es");
+const fld=(r,i,f)=>{const[k,l,t,o]=f,v=r[k]==null?"":r[k],a='data-i="'+i+'" data-f="'+k+'"';if(t=="m")return"<div><span>"+l+'</span><div class="im"><span class="thm" style="'+bgi(r,i)+'"></span><input type="file" accept="image/*" '+a+'><button class="sb" data-m="rm" data-i="'+i+'">移除</button></div></div>';return"<label>"+l+(t=="t"?"<textarea "+a+">"+esc(v)+"</textarea>":t=="s"?"<select "+a+">"+o.map(x=>'<option value="'+x[0]+'"'+(x[0]==v?" selected":"")+">"+x[1]+"</option>").join("")+"</select>":"<input "+(t=="n"?'type="number" ':t=="l"?'list="pl2" placeholder="#events 或 https://…" ':"")+a+' value="'+esc(v)+'">')+"</label>"};
+function renderEd(){$("#et").innerHTML=Object.keys(SC).map(k=>'<button class="'+(k==ek?"on":"")+'" data-t="'+k+'">'+SC[k].t+"</button>").join("");const c=SC[ek],rs=c.o?[D.site]:D[ek];ebd.innerHTML=rs.map((r,i)=>'<div class="rc">'+c.f.map(f=>fld(r,i,f)).join("")+(c.o?"":'<div style="grid-column:1/-1"><button class="sb" data-m="up" data-i="'+i+'">上移</button> <button class="sb" data-m="dn" data-i="'+i+'">下移</button> <button class="sb" data-m="del" data-i="'+i+'">刪除</button></div>')+"</div>").join("")+(c.o?"":'<button class="sb add" data-m="add">＋ 新增</button>')}
+const mark=()=>{es.textContent="有未發佈的修改，按「發佈」才會生效"};
+let tm;
+ebd.addEventListener("input",e=>{const t=e.target,f=t.dataset.f;if(!f||t.type=="file")return;const r=SC[ek].o?D.site:D[ek][+t.dataset.i];r[f]=t.type=="number"?+t.value||0:t.value;mark();clearTimeout(tm);tm=setTimeout(rAll,300)});
+function shrink(f){return new Promise((ok2,no)=>{const fr=new FileReader();fr.onerror=no;fr.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{const k=Math.min(1,1800/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);c.toBlob(b=>b?ok2(b):no(),"image/jpeg",.85)};im.src=fr.result};fr.readAsDataURL(f)})}
+ebd.addEventListener("change",async e=>{const t=e.target;if(t.type!="file"||!t.files[0])return;const as=await(window.claude&&claude.use("assets"));if(!as){es.textContent="這個帳號沒有上傳照片的權限";return}try{es.textContent="上傳中…";const r=await as.upload(await shrink(t.files[0]));D[ek][+t.dataset.i].img=r.id;rAll();renderEd();mark()}catch(x){es.textContent="上傳失敗，請換一張照片再試"}});
+ebd.onclick=e=>{const b=e.target.closest("button");if(!b)return;const m=b.dataset.m,i=+b.dataset.i,a=D[ek];if(m=="add")a.push({...NEW[ek]});else if(m=="del")a.splice(i,1);else if(m=="up"&&i>0)[a[i-1],a[i]]=[a[i],a[i-1]];else if(m=="dn"&&i<a.length-1)[a[i+1],a[i]]=[a[i],a[i+1]];else if(m=="rm")a[i].img="";else return;rAll();renderEd();mark()};
+$("#et").onclick=e=>{const b=e.target.closest("[data-t]");if(b){ek=b.dataset.t;renderEd()}};
+$("#eb0").onclick=()=>{ed.classList.add("open");document.body.classList.add("ed");renderEd()};
+$("#ex2").onclick=()=>{ed.classList.remove("open");document.body.classList.remove("ed")};
+const doc=()=>'<!doctype html><html lang="zh-Hant"><head>'+HEAD0+'</head><body id="top">'+BODY0+'<script type="application/json" id="site-data">'+JSON.stringify(D).replace(/</g,"\\u003c")+'<\/script><script id="app-js">'+$("#app-js").textContent+"<\/script></body></html>";
+$("#sv").onclick=async()=>{const a=await(window.claude&&claude.use("artifact"));if(!a){es.textContent="目前無法發佈";return}es.textContent="發佈中…";try{await a.publish(doc())}catch(x){es.textContent=x&&x.code=="conflict"?"剛剛有人也改過，頁面會重新載入，請再改一次":"發佈失敗："+(x&&(x.code||x.message)||"請稍後再試")}};
+(async()=>{try{const u=await(window.claude&&claude.use("user"));if(u&&await u.canEdit())$("#eb0").hidden=false}catch(x){}})();
+/* 深色與淺色 */
+const dm=matchMedia("(prefers-color-scheme:dark)"),RT=document.documentElement,isDark=()=>RT.dataset.theme?RT.dataset.theme=="dark":dm.matches;
+function paintTh(){const d=isDark(),b=$("#th");b.textContent=d?"☀ 淺色":"☾ 深色";b.setAttribute("aria-pressed",d)}
+try{const v=localStorage.getItem("hsm-theme");if(v=="dark"||v=="light")RT.dataset.theme=v}catch(x){}
+$("#th").onclick=()=>{const m=isDark()?"light":"dark";RT.dataset.theme=m;try{localStorage.setItem("hsm-theme",m)}catch(x){}paintTh()};
+if(dm.addEventListener)dm.addEventListener("change",paintTh);paintTh();
+</script></body></html>
